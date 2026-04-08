@@ -1,0 +1,3 @@
+* ascii-armor for strings
+* md5/sha1 for 16-bit vecs
+* evaluation of rander.  is rc16 a good RNG as used?

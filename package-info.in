@@ -1,0 +1,19 @@
+(ecrypto
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "Crypto functionality in Emacs Lisp."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (ascii-armor blowfish des hex-util md4 md5-dl md5-el md5 paranoid rander rc16 rijndael sha1-dl sha1-el sha1)
+   requires (REQUIRES)
+   type regular
+))
